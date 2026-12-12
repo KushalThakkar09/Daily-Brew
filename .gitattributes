@@ -1,0 +1,2 @@
+# Preserve graded file digests on Windows and Unix checkouts.
+results_*.json -text

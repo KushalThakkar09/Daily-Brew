@@ -1,0 +1,3 @@
+# Daily Brew project context
+
+Build the mandatory Brew Buddy comparison and the user's chosen product storefront. Keep the full-KB starter baseline, measure both versions with the same model and questions, and preserve failed answers. Use provider token counts. Use Python's standard library and browser-native HTML, CSS and JavaScript. Keep the storefront reusable through JSON files. Serve only public assets and API responses. Keep model weights, credentials and machine-specific paths outside the repository. Run `python app.py`, then open the printed local address. Run `python evaluate.py` against a running local model to refresh the evidence and regrade before publishing new scores.

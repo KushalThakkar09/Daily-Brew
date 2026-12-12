@@ -1,0 +1,3 @@
+id: kb-006
+topic: classic
+text: The Classic Cold Brew six-pack contains six 200 ml bottles. It costs ₹540 (MRP ₹600). Its only ingredients are filtered water and Arabica coffee.

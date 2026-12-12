@@ -1,0 +1,3 @@
+id: kb-011
+topic: offer
+text: The storefront shows the current promotion and its validity dates. Expired promotions cannot be applied. Two discount codes cannot be combined.

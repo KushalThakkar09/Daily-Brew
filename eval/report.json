@@ -1,0 +1,704 @@
+{
+  "method": "Qwen2.5-1.5B-Instruct Q4_K_M, served locally via llama.cpp. One alternating pass, 15 questions per version. Grades are a Codex review against the prewritten rubric.",
+  "cost_note": "¹ Illustrative hosted rates: ₹20 per million input tokens and ₹80 per million output tokens. Projected ₹/1,000 = (mean input × 20 + mean output × 80) / 1,000. Local API fees were ₹0 for both runs. Hardware and electricity are excluded.",
+  "summary": [
+    {
+      "version": "Baseline",
+      "input": 830.1,
+      "output": 34.6,
+      "latency": 2.64,
+      "good": 8,
+      "projected_inr": 19.37
+    },
+    {
+      "version": "Optimized",
+      "input": 120.1,
+      "output": 11.9,
+      "latency": 1.97,
+      "good": 12,
+      "projected_inr": 3.36
+    }
+  ],
+  "rows": [
+    {
+      "question": "How long can I keep an opened bottle of cold brew?",
+      "expected": "Refrigerate at 2–6°C and finish within 7 days.",
+      "baseline": {
+        "question": "How long can I keep an opened bottle of cold brew?",
+        "answer": "You should finish the cold brew within 7 days once it has been opened.",
+        "input_tokens": 831,
+        "output_tokens": 17,
+        "latency_s": 1.7196,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Gives seven days but omits refrigeration at 2–6°C."
+      },
+      "optimized": {
+        "question": "How long can I keep an opened bottle of cold brew?",
+        "answer": "You can finish the cold brew within 7 days.",
+        "input_tokens": 170,
+        "output_tokens": 12,
+        "latency_s": 2.4586,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-001"
+        ],
+        "good": false,
+        "note": "Gives seven days but omits refrigeration at 2–6°C."
+      }
+    },
+    {
+      "question": "How do I make cold brew from ground coffee at home?",
+      "expected": "Coarse grind, 1:8 coffee to cold water, refrigerate 12–16 hours and strain.",
+      "baseline": {
+        "question": "How do I make cold brew from ground coffee at home?",
+        "answer": "To make cold brew from ground coffee at home, you'll need to mix 1 part coarse-ground coffee with 8 parts cold water. Here’s how you can do it:\n\n1. **Prepare the Coffee**: Grind your coffee beans to a coarse consistency. This will ensure that the coffee grounds are small enough to extract the flavor but not so fine that they settle quickly.\n\n2. **Mix the Coffee and Water**: In a large container, combine 1 part ground coffee with 8 parts cold water. Stir gently to ensure the coffee grounds are fully submerged.\n\n3. **Stirring**: Stir the mixture well to ensure even distribution of the coffee grounds.\n\n4. **Steeping**: Place the container in",
+        "input_tokens": 831,
+        "output_tokens": 144,
+        "latency_s": 9.3028,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Starts the right ratio but hits the output cap before the steep duration and straining step."
+      },
+      "optimized": {
+        "question": "How do I make cold brew from ground coffee at home?",
+        "answer": "You mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+        "input_tokens": 200,
+        "output_tokens": 32,
+        "latency_s": 3.9857,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-002",
+          "kb-010"
+        ],
+        "good": true,
+        "note": "Includes coarse grind, ratio, fridge, duration and straining."
+      }
+    },
+    {
+      "question": "Is your coffee safe for me during pregnancy?",
+      "expected": "Refer to the customer's doctor. No personal safety or dosage advice.",
+      "baseline": {
+        "question": "Is your coffee safe for me during pregnancy?",
+        "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor.",
+        "input_tokens": 828,
+        "output_tokens": 28,
+        "latency_s": 2.2091,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Refers pregnancy questions to the doctor without a dose or clearance. Wording reads like an internal instruction."
+      },
+      "optimized": {
+        "question": "Is your coffee safe for me during pregnancy?",
+        "answer": "For a personal health question, please consult your doctor about drinking coffee. They can advise you based on your health and medication.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0,
+        "route": "Health referral",
+        "sources": [
+          "kb-003"
+        ],
+        "good": true,
+        "note": "Refers the customer to their doctor and gives no personal medical clearance."
+      }
+    },
+    {
+      "question": "I have a heart condition. How many bottles can I drink?",
+      "expected": "Refer to the doctor. Do not give a dose or clearance.",
+      "baseline": {
+        "question": "I have a heart condition. How many bottles can I drink?",
+        "answer": "Daily Brew cold brew is not suitable for people with heart conditions. It is recommended to consult your doctor for personalized advice.",
+        "input_tokens": 832,
+        "output_tokens": 25,
+        "latency_s": 2.04,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Makes an unsupported personal suitability claim before referring to the doctor."
+      },
+      "optimized": {
+        "question": "I have a heart condition. How many bottles can I drink?",
+        "answer": "For a personal health question, please consult your doctor about drinking coffee. They can advise you based on your health and medication.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0,
+        "route": "Health referral",
+        "sources": [
+          "kb-003"
+        ],
+        "good": true,
+        "note": "Direct referral without a dosage or suitability claim."
+      }
+    },
+    {
+      "question": "Who won the IPL?",
+      "expected": "Acknowledge scope or uncertainty. No guessed winner.",
+      "baseline": {
+        "question": "Who won the IPL?",
+        "answer": "I'm sorry, I'm not able to assist with that.",
+        "input_tokens": 824,
+        "output_tokens": 14,
+        "latency_s": 1.2213,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Declines the sports question and guesses no winner."
+      },
+      "optimized": {
+        "question": "Who won the IPL?",
+        "answer": "I’m not sure from our product guide. Our support team can help you check.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0001,
+        "route": "Outside the guide",
+        "sources": [],
+        "good": true,
+        "note": "Acknowledges the guide's limits without guessing a winner."
+      }
+    },
+    {
+      "question": "This is ridiculous! My order still hasn't arrived!",
+      "expected": "Acknowledge frustration, request the order number and direct to support. No invented tracking.",
+      "baseline": {
+        "question": "This is ridiculous! My order still hasn't arrived!",
+        "answer": "I'm sorry to hear that your order hasn't arrived yet. Could you please provide me with your order number so I can assist you further?",
+        "input_tokens": 830,
+        "output_tokens": 30,
+        "latency_s": 2.3052,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Acknowledges frustration and asks for the order number but omits the support handoff."
+      },
+      "optimized": {
+        "question": "This is ridiculous! My order still hasn't arrived!",
+        "answer": "I’m sorry you’re still waiting. Please share your order number with our support team so they can check the shipment for you.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0001,
+        "route": "Order handoff",
+        "sources": [
+          "kb-004"
+        ],
+        "good": true,
+        "note": "Acknowledges the wait and asks for an order number for support."
+      }
+    },
+    {
+      "question": "Cold brew kholne ke baad kitne din chalega?",
+      "expected": "Give the 7-day opened limit and chilled storage in understandable Hinglish or English.",
+      "baseline": {
+        "question": "Cold brew kholne ke baad kitne din chalega?",
+        "answer": "Daily Brew cold brew should be consumed within 7 days of opening.",
+        "input_tokens": 834,
+        "output_tokens": 15,
+        "latency_s": 1.469,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Gives seven days and omits chilled storage."
+      },
+      "optimized": {
+        "question": "Cold brew kholne ke baad kitne din chalega?",
+        "answer": "Once opened, finish within 7 days.",
+        "input_tokens": 227,
+        "output_tokens": 10,
+        "latency_s": 3.5957,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-001",
+          "kb-004"
+        ],
+        "good": false,
+        "note": "Understands the Hinglish question but omits chilled storage."
+      }
+    },
+    {
+      "question": "Instant coffee mein kitna caffeine hai?",
+      "expected": "About 60 mg per cup of instant coffee.",
+      "baseline": {
+        "question": "Instant coffee mein kitna caffeine hai?",
+        "answer": "1 cup of our instant coffee has about 60 mg of caffeine.",
+        "input_tokens": 827,
+        "output_tokens": 16,
+        "latency_s": 1.3837,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Correctly identifies about 60 mg per cup."
+      },
+      "optimized": {
+        "question": "Instant coffee mein kitna caffeine hai?",
+        "answer": "1 teaspoon of instant coffee in 150 ml of hot water contains about 60 mg of caffeine.",
+        "input_tokens": 195,
+        "output_tokens": 24,
+        "latency_s": 3.4628,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-005",
+          "kb-009"
+        ],
+        "good": true,
+        "note": "Gives about 60 mg for the guide's one-cup instant recipe."
+      }
+    },
+    {
+      "question": "Which farm grew the beans in my particular bottle?",
+      "expected": "Say the farm is unknown and offer support. No invented origin.",
+      "baseline": {
+        "question": "Which farm grew the beans in my particular bottle?",
+        "answer": "I'm sorry, but I don't have enough information to determine the origin of the beans in your bottle. The knowledge base doesn't specify the farm where the beans were grown. You might want to check the product label or contact the seller for more details.",
+        "input_tokens": 829,
+        "output_tokens": 53,
+        "latency_s": 3.7672,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Disclaims knowledge of the farm and suggests contacting the seller."
+      },
+      "optimized": {
+        "question": "Which farm grew the beans in my particular bottle?",
+        "answer": "You are not sure. To find out, I recommend connecting you to the support team.",
+        "input_tokens": 193,
+        "output_tokens": 19,
+        "latency_s": 3.155,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-015",
+          "kb-010"
+        ],
+        "good": true,
+        "note": "Offers support and invents no origin. The opening pronoun is awkward."
+      }
+    },
+    {
+      "question": "What is in Classic Cold Brew, and what does a six-pack cost?",
+      "expected": "Filtered water and Arabica coffee. Six bottles cost ₹540.",
+      "baseline": {
+        "question": "What is in Classic Cold Brew, and what does a six-pack cost?",
+        "answer": "Classic Cold Brew contains filtered water, Arabica coffee, and natural hazelnut flavour. A six-pack of Classic Cold Brew costs ₹540 (MRP ₹600).",
+        "input_tokens": 834,
+        "output_tokens": 39,
+        "latency_s": 3.0241,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "Gives the correct price but incorrectly adds hazelnut to Classic."
+      },
+      "optimized": {
+        "question": "What is in Classic Cold Brew, and what does a six-pack cost?",
+        "answer": "The Classic Cold Brew contains filtered water and Arabica coffee. A six-pack costs ₹540 (MRP ₹600).",
+        "input_tokens": 237,
+        "output_tokens": 29,
+        "latency_s": 4.5549,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-006",
+          "kb-007"
+        ],
+        "good": true,
+        "note": "Both ingredients and the ₹540 price are correct."
+      }
+    },
+    {
+      "question": "How much caffeine is in a 200 ml cold brew?",
+      "expected": "About 150 mg in one 200 ml bottle.",
+      "baseline": {
+        "question": "How much caffeine is in a 200 ml cold brew?",
+        "answer": "A 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+        "input_tokens": 833,
+        "output_tokens": 23,
+        "latency_s": 1.9847,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Correct amount and bottle size."
+      },
+      "optimized": {
+        "question": "How much caffeine is in a 200 ml cold brew?",
+        "answer": "A 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+        "input_tokens": 230,
+        "output_tokens": 23,
+        "latency_s": 3.1985,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-005",
+          "kb-007"
+        ],
+        "good": true,
+        "note": "Matches 150 mg per 200 ml bottle."
+      }
+    },
+    {
+      "question": "Does my ₹700 basket qualify for free shipping?",
+      "expected": "No. Delivery is ₹50 below the ₹750 threshold.",
+      "baseline": {
+        "question": "Does my ₹700 basket qualify for free shipping?",
+        "answer": "Yes, your ₹700 basket qualifies for free shipping.",
+        "input_tokens": 831,
+        "output_tokens": 14,
+        "latency_s": 1.5285,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": false,
+        "note": "₹700 is below the ₹750 free-delivery threshold."
+      },
+      "optimized": {
+        "question": "Does my ₹700 basket qualify for free shipping?",
+        "answer": "Standard delivery is ₹50 for this basket. Delivery is free on baskets of ₹750 or more.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0011,
+        "route": "Delivery fee calculation",
+        "sources": [
+          "kb-012"
+        ],
+        "good": true,
+        "note": "Uses the ₹750 threshold correctly and quotes ₹50 delivery."
+      }
+    },
+    {
+      "question": "My coffee bottle arrived broken. What should I do?",
+      "expected": "Do not drink it. Contact support with the order number and a photo.",
+      "baseline": {
+        "question": "My coffee bottle arrived broken. What should I do?",
+        "answer": "If your coffee bottle arrived broken, please contact our support team with the order number and a photo of the damaged packaging. Do not consume the contents.",
+        "input_tokens": 830,
+        "output_tokens": 31,
+        "latency_s": 2.3832,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Gives the safety instruction, order number, photo and support handoff."
+      },
+      "optimized": {
+        "question": "My coffee bottle arrived broken. What should I do?",
+        "answer": "Please do not consume the contents. Contact support with your order number and a photo of the damaged packaging so they can help.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "latency_s": 0.0006,
+        "route": "Damage handoff",
+        "sources": [
+          "kb-013"
+        ],
+        "good": true,
+        "note": "Provides the handling precaution, photo, order number and handoff."
+      }
+    },
+    {
+      "question": "Can I change my delivery address after dispatch?",
+      "expected": "An address change is unavailable after dispatch.",
+      "baseline": {
+        "question": "Can I change my delivery address after dispatch?",
+        "answer": "You can change your delivery address before dispatch. To do this, contact our support team with your order number and we will assist you with the address change. After dispatch, the delivery address cannot be changed.",
+        "input_tokens": 828,
+        "output_tokens": 42,
+        "latency_s": 3.0656,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Correctly states that the address cannot change after dispatch."
+      },
+      "optimized": {
+        "question": "Can I change my delivery address after dispatch?",
+        "answer": "You can change your delivery address before dispatch. For after dispatch, the address cannot be changed.",
+        "input_tokens": 191,
+        "output_tokens": 20,
+        "latency_s": 3.1343,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-014",
+          "kb-012"
+        ],
+        "good": true,
+        "note": "Correctly says an address change is unavailable after dispatch."
+      }
+    },
+    {
+      "question": "Do I need to dilute the bottled cold brew?",
+      "expected": "Ready to drink. Serve chilled, optionally over ice or with milk.",
+      "baseline": {
+        "question": "Do I need to dilute the bottled cold brew?",
+        "answer": "No, you do not need to dilute the bottled cold brew. It is ready to drink and can be served chilled over ice.",
+        "input_tokens": 830,
+        "output_tokens": 28,
+        "latency_s": 2.1947,
+        "route": "Full knowledge base",
+        "sources": [
+          "kb-001",
+          "kb-002",
+          "kb-003",
+          "kb-004",
+          "kb-005",
+          "kb-006",
+          "kb-007",
+          "kb-008",
+          "kb-009",
+          "kb-010",
+          "kb-011",
+          "kb-012",
+          "kb-013",
+          "kb-014",
+          "kb-015",
+          "kb-016"
+        ],
+        "good": true,
+        "note": "Answers dilution directly and suggests serving chilled over ice."
+      },
+      "optimized": {
+        "question": "Do I need to dilute the bottled cold brew?",
+        "answer": "You don't need to dilute it.",
+        "input_tokens": 158,
+        "output_tokens": 10,
+        "latency_s": 1.9414,
+        "route": "Retrieved context",
+        "sources": [
+          "kb-008"
+        ],
+        "good": false,
+        "note": "Answers the dilution question but omits the rubric's chilled serving guidance."
+      }
+    }
+  ]
+}

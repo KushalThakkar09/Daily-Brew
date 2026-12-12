@@ -1,0 +1,3 @@
+id: kb-009
+topic: instant
+text: For one cup of instant coffee, dissolve one teaspoon in 150 ml of hot water. Add milk to taste.

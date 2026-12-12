@@ -1,0 +1,8 @@
+{
+  "message": "Take 15% off two or more packs",
+  "code": "BREW15",
+  "percent": 15,
+  "minPacks": 2,
+  "start": "2026-12-01T00:00:00+05:30",
+  "end": "2027-01-01T00:00:00+05:30"
+}

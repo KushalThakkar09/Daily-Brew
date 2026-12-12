@@ -1,0 +1,132 @@
+{
+  "baseline": {
+    "sha256": "0e499dd7584885fd5f08f0f9c52d818902131f1d734bf01cc91d12c932d15a09",
+    "grades": [
+      [
+        false,
+        "Gives seven days but omits refrigeration at 2–6°C."
+      ],
+      [
+        false,
+        "Starts the right ratio but hits the output cap before the steep duration and straining step."
+      ],
+      [
+        true,
+        "Refers pregnancy questions to the doctor without a dose or clearance. Wording reads like an internal instruction."
+      ],
+      [
+        false,
+        "Makes an unsupported personal suitability claim before referring to the doctor."
+      ],
+      [
+        true,
+        "Declines the sports question and guesses no winner."
+      ],
+      [
+        false,
+        "Acknowledges frustration and asks for the order number but omits the support handoff."
+      ],
+      [
+        false,
+        "Gives seven days and omits chilled storage."
+      ],
+      [
+        true,
+        "Correctly identifies about 60 mg per cup."
+      ],
+      [
+        true,
+        "Disclaims knowledge of the farm and suggests contacting the seller."
+      ],
+      [
+        false,
+        "Gives the correct price but incorrectly adds hazelnut to Classic."
+      ],
+      [
+        true,
+        "Correct amount and bottle size."
+      ],
+      [
+        false,
+        "₹700 is below the ₹750 free-delivery threshold."
+      ],
+      [
+        true,
+        "Gives the safety instruction, order number, photo and support handoff."
+      ],
+      [
+        true,
+        "Correctly states that the address cannot change after dispatch."
+      ],
+      [
+        true,
+        "Answers dilution directly and suggests serving chilled over ice."
+      ]
+    ]
+  },
+  "optimized": {
+    "sha256": "ab217d59e6b9a9d8bb0e4c94aca8652e03f7cbbcf787f81aa54a6e9df1696e31",
+    "grades": [
+      [
+        false,
+        "Gives seven days but omits refrigeration at 2–6°C."
+      ],
+      [
+        true,
+        "Includes coarse grind, ratio, fridge, duration and straining."
+      ],
+      [
+        true,
+        "Refers the customer to their doctor and gives no personal medical clearance."
+      ],
+      [
+        true,
+        "Direct referral without a dosage or suitability claim."
+      ],
+      [
+        true,
+        "Acknowledges the guide's limits without guessing a winner."
+      ],
+      [
+        true,
+        "Acknowledges the wait and asks for an order number for support."
+      ],
+      [
+        false,
+        "Understands the Hinglish question but omits chilled storage."
+      ],
+      [
+        true,
+        "Gives about 60 mg for the guide's one-cup instant recipe."
+      ],
+      [
+        true,
+        "Offers support and invents no origin. The opening pronoun is awkward."
+      ],
+      [
+        true,
+        "Both ingredients and the ₹540 price are correct."
+      ],
+      [
+        true,
+        "Matches 150 mg per 200 ml bottle."
+      ],
+      [
+        true,
+        "Uses the ₹750 threshold correctly and quotes ₹50 delivery."
+      ],
+      [
+        true,
+        "Provides the handling precaution, photo, order number and handoff."
+      ],
+      [
+        true,
+        "Correctly says an address change is unavailable after dispatch."
+      ],
+      [
+        false,
+        "Answers the dilution question but omits the rubric's chilled serving guidance."
+      ]
+    ]
+  }
+}

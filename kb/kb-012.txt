@@ -1,0 +1,3 @@
+id: kb-012
+topic: delivery-fee
+text: Standard delivery is free on baskets of ₹750 or more. Below ₹750, the delivery fee is ₹50.

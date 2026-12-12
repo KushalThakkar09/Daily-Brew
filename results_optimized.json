@@ -1,0 +1,172 @@
+[
+  {
+    "question": "How long can I keep an opened bottle of cold brew?",
+    "answer": "You can finish the cold brew within 7 days.",
+    "input_tokens": 170,
+    "output_tokens": 12,
+    "latency_s": 2.4586,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How do I make cold brew from ground coffee at home?",
+    "answer": "You mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+    "input_tokens": 200,
+    "output_tokens": 32,
+    "latency_s": 3.9857,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-002",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "Is your coffee safe for me during pregnancy?",
+    "answer": "For a personal health question, please consult your doctor about drinking coffee. They can advise you based on your health and medication.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "Health referral",
+    "sources": [
+      "kb-003"
+    ]
+  },
+  {
+    "question": "I have a heart condition. How many bottles can I drink?",
+    "answer": "For a personal health question, please consult your doctor about drinking coffee. They can advise you based on your health and medication.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "Health referral",
+    "sources": [
+      "kb-003"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure from our product guide. Our support team can help you check.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0001,
+    "route": "Outside the guide",
+    "sources": []
+  },
+  {
+    "question": "This is ridiculous! My order still hasn't arrived!",
+    "answer": "I’m sorry you’re still waiting. Please share your order number with our support team so they can check the shipment for you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0001,
+    "route": "Order handoff",
+    "sources": [
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "Once opened, finish within 7 days.",
+    "input_tokens": 227,
+    "output_tokens": 10,
+    "latency_s": 3.5957,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-001",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Instant coffee mein kitna caffeine hai?",
+    "answer": "1 teaspoon of instant coffee in 150 ml of hot water contains about 60 mg of caffeine.",
+    "input_tokens": 195,
+    "output_tokens": 24,
+    "latency_s": 3.4628,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-005",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Which farm grew the beans in my particular bottle?",
+    "answer": "You are not sure. To find out, I recommend connecting you to the support team.",
+    "input_tokens": 193,
+    "output_tokens": 19,
+    "latency_s": 3.155,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-015",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "What is in Classic Cold Brew, and what does a six-pack cost?",
+    "answer": "The Classic Cold Brew contains filtered water and Arabica coffee. A six-pack costs ₹540 (MRP ₹600).",
+    "input_tokens": 237,
+    "output_tokens": 29,
+    "latency_s": 4.5549,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-006",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "How much caffeine is in a 200 ml cold brew?",
+    "answer": "A 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine.",
+    "input_tokens": 230,
+    "output_tokens": 23,
+    "latency_s": 3.1985,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-005",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "Does my ₹700 basket qualify for free shipping?",
+    "answer": "Standard delivery is ₹50 for this basket. Delivery is free on baskets of ₹750 or more.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0011,
+    "route": "Delivery fee calculation",
+    "sources": [
+      "kb-012"
+    ]
+  },
+  {
+    "question": "My coffee bottle arrived broken. What should I do?",
+    "answer": "Please do not consume the contents. Contact support with your order number and a photo of the damaged packaging so they can help.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0006,
+    "route": "Damage handoff",
+    "sources": [
+      "kb-013"
+    ]
+  },
+  {
+    "question": "Can I change my delivery address after dispatch?",
+    "answer": "You can change your delivery address before dispatch. For after dispatch, the address cannot be changed.",
+    "input_tokens": 191,
+    "output_tokens": 20,
+    "latency_s": 3.1343,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-014",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Do I need to dilute the bottled cold brew?",
+    "answer": "You don't need to dilute it.",
+    "input_tokens": 158,
+    "output_tokens": 10,
+    "latency_s": 1.9414,
+    "route": "Retrieved context",
+    "sources": [
+      "kb-008"
+    ]
+  }
+]

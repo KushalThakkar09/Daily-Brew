@@ -1,0 +1,8 @@
+{
+  "finished_utc": "2026-12-12T18:35:17.212448+00:00",
+  "model": "qwen-local",
+  "questions": 15,
+  "temperature": 0,
+  "max_output_tokens": 144,
+  "measurement": "One sequential pass, alternating which version runs first."
+}

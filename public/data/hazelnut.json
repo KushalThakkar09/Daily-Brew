@@ -1,0 +1,50 @@
+{
+  "slug": "hazelnut",
+  "title": "Hazelnut Cold Brew",
+  "brand": "Daily Brew",
+  "category": "Bottled coffee",
+  "pack": "200 ml × 6 bottles",
+  "description": "Toasted hazelnut meets a mellow Arabica base. Rich and fragrant on the first sip, with a soft finish.",
+  "notes": "Hazelnut · Dark cocoa",
+  "price": 594,
+  "mrp": 660,
+  "ingredients": "Filtered water, Arabica coffee and natural hazelnut flavour. Contains hazelnut.",
+  "benefits": [
+    "Toasted hazelnut flavour",
+    "No added sugar",
+    "Ready to pour"
+  ],
+  "serve": "Chill well, pour over ice and enjoy black or with a splash of milk.",
+  "image": "/images/hazelnut.webp",
+  "alt": "A chilled Hazelnut Cold Brew bottle beside an iced coffee",
+  "faqs": [
+    [
+      "How should I store it?",
+      "Refrigerate at 2–6°C and finish within 7 days of opening."
+    ],
+    [
+      "How much caffeine is in a bottle?",
+      "Each 200 ml bottle contains about 150 mg of caffeine."
+    ],
+    [
+      "Do I need to dilute it?",
+      "It is ready to drink straight from the fridge. Ice and milk are optional."
+    ],
+    [
+      "Does it contain nuts?",
+      "Yes. This recipe contains hazelnut."
+    ]
+  ],
+  "reviews": [
+    {
+      "name": "Rhea P.",
+      "text": "The hazelnut is gentle and the coffee still comes through.",
+      "stars": 5
+    },
+    {
+      "name": "Dev A.",
+      "text": "Great over ice with a little milk. The aroma is my favourite part.",
+      "stars": 5
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "classic",
+  "title": "Classic Cold Brew",
+  "brand": "Daily Brew",
+  "category": "Bottled coffee",
+  "pack": "200 ml × 6 bottles",
+  "description": "A slow steep brings out the cocoa sweetness of Arabica. Smooth straight from the fridge, with a clean finish over ice.",
+  "notes": "Cocoa · Toasted almond",
+  "price": 540,
+  "mrp": 600,
+  "ingredients": "Filtered water and Arabica coffee.",
+  "benefits": [
+    "Slow-steeped Arabica",
+    "No added sugar",
+    "Ready to pour"
+  ],
+  "serve": "Chill well, pour over ice and enjoy black or with a splash of milk.",
+  "image": "/images/classic.webp",
+  "alt": "A chilled Classic Cold Brew bottle beside an iced coffee",
+  "faqs": [
+    [
+      "How should I store it?",
+      "Refrigerate at 2–6°C and finish within 7 days of opening."
+    ],
+    [
+      "How much caffeine is in a bottle?",
+      "Each 200 ml bottle contains about 150 mg of caffeine."
+    ],
+    [
+      "Do I need to dilute it?",
+      "It is ready to drink straight from the fridge. Ice and milk are optional."
+    ],
+    [
+      "Is there any added sugar?",
+      "There is no added sugar in Classic Cold Brew."
+    ]
+  ],
+  "reviews": [
+    {
+      "name": "Mira S.",
+      "text": "The cocoa note really comes through when I pour it over a big ice cube.",
+      "stars": 5
+    },
+    {
+      "name": "Kabir R.",
+      "text": "Smooth enough to drink black. I like mine with a splash of oat milk.",
+      "stars": 4
+    }
+  ]
+}

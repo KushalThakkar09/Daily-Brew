@@ -1,0 +1,3 @@
+id: kb-008
+topic: serving
+text: Both bottled cold brews are ready to drink. Serve chilled over ice. Add a splash of milk or oat drink if you like. No dilution is required.
